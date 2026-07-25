@@ -15,13 +15,13 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: 'Letters to You — Happy Birthday Viona Nathania',
-  description: 'An immersive celestial birthday journey crafted with quiet love and starlight memories.',
-  keywords: ['Birthday', 'Viona Nathania', 'Letters to You', 'Albert Willyam', 'Memories'],
+  title: 'Letters to You',
+  description: 'A small celestial birthday surprise crafted for a special day.',
+  keywords: ['Birthday', 'Viona Nathania', 'Letters to You', 'Albert Willyam'],
   authors: [{ name: 'Albert Willyam' }],
   openGraph: {
-    title: 'Letters to You — Happy Birthday Viona Nathania',
-    description: 'Tonight, the stars have a little more to say.',
+    title: 'Letters to You — A small birthday surprise',
+    description: 'A small surprise for someone celebrating a special day.',
     type: 'website',
   },
 };
