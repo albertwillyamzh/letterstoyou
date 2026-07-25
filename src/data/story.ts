@@ -121,7 +121,6 @@ export const storyData: StoryContent = {
       "I hope this new chapter brings you many good things, kind people, exciting experiences, and plenty of moments that make you genuinely happy.",
       "You deserve to have a wonderful day today.",
       "And maybe, if you don’t mind, I’d be happy to be around for a few of the stories that come next.",
-      "Enjoy your special day.",
     ],
     signOff: "— Albert Willyam",
   },
