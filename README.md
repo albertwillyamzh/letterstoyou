@@ -1,36 +1,114 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Letters to You — Interactive Birthday Experience 🌌✨
 
-## Getting Started
+A polished, production-ready interactive birthday web app titled **“Letters to You”**, crafted for **Viona Nathania** from **Albert Willyam**.
 
-First, run the development server:
+Built with **Next.js 15 (App Router)**, **TypeScript**, **Tailwind CSS**, **Framer Motion**, and **Lucide React**.
+
+---
+
+## 🌟 Key Features
+
+1. **Intro Opt-In Scene**: Dark screen CTA unlocking background music and revealing the midnight sky.
+2. **Hero Scene**: Cinematic text reveal, glowing typography, and subtle scroll indicators.
+3. **Memories Photo Story**: Alternating responsive layout with parallax scroll animations and rich captions.
+4. **Illuminated Timeline**: Vertical progress line with glowing nodes and milestone stories.
+5. **Interactive Gallery & Lightbox**: Responsive photo grid, accessible modal lightbox, keyboard navigation (`←`, `→`, `Esc`), and focus traps.
+6. **Stationery Birthday Letter Card**: Warm ambient lighting, letterpress card aesthetics, and gradual scroll-revealed paragraphs.
+7. **Interactive Birthday Wish**: Interactive glowing star that triggers a shooting star across the canvas sky and tasteful particle celebration.
+8. **Ending & Replay**: Smooth scroll reset to the top without reloading the page.
+9. **Accessibility & Performance**: `prefers-reduced-motion` support, semantic HTML5, zero heavy 3D overhead, and clean audio fallback.
+
+---
+
+## 🚀 How to Run the Project
+
+### Prerequisites
+- Node.js 18.x or higher
+- npm (or yarn / pnpm)
+
+### Installation & Local Development
 
 ```bash
+# 1. Install dependencies
+npm install
+
+# 2. Run the development server
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+
+# 3. Open in your browser
+http://localhost:3000
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+---
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## 📝 Customizing Content
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+All personalized text and metadata are stored in a single source of truth:
 
-## Learn More
+```
+src/data/story.ts
+```
 
-To learn more about Next.js, take a look at the following resources:
+In `src/data/story.ts`, you can easily replace:
+- `recipientName`: Recipient's full name (e.g., "Viona Nathania")
+- `senderName`: Sender's name (e.g., "Albert Willyam")
+- `birthdayDate`: Birthday date string (e.g., "July 26")
+- `intro`: Intro CTA headline and button label
+- `hero`: Greeting line and supporting copy
+- `memories`: 6 memory items (title, caption, date, location, image URL)
+- `timeline`: 4 timeline milestones (chapter title, date, description)
+- `gallery`: 8 photo gallery items
+- `letter`: Heading, salutation, paragraphs, and sign-off
+- `wish`: Wish button text and fulfilled message
+- `ending`: Ending copy and replay button label
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+---
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## 📸 Adding Your Own Photos
 
-## Deploy on Vercel
+Place your image files in:
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+```
+public/photos/
+```
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- Supported formats: `.jpg`, `.png`, `.webp`, `.svg`
+- Update the `imageUrl` fields in `src/data/story.ts` (e.g., `/photos/my-photo-1.jpg`).
+
+---
+
+## 🎵 Adding Background Music
+
+Place your MP3 audio file in:
+
+```
+public/music/ambient.mp3
+```
+
+- Update `storyData.music.audioUrl` in `src/data/story.ts` if using a different filename or external audio link.
+- If audio is muted or restricted by browser policy, the app automatically falls back to an ambient Web Audio API synthesizer.
+
+---
+
+## 🚢 How to Deploy
+
+### Option 1: Vercel (Recommended)
+1. Push your code to a GitHub / GitLab repository.
+2. Import the repository into [Vercel](https://vercel.com).
+3. Vercel automatically detects Next.js. Click **Deploy**.
+
+### Option 2: Production Build Locally
+
+```bash
+# Create production bundle
+npm run build
+
+# Start production server
+npm start
+```
+
+---
+
+## 🛡️ License
+
+Crafted with care. Free to use for personal birthday celebrations.
